@@ -18,7 +18,7 @@ export function Loading(): React.ReactElement | null {
   return (
     <div className={loaderStyles.loadingScreen}>
       <img
-        src="/assets/cubix/images/cubix-close-up-cute.png"
+        src="/assets/cubix/images/cubix-close-up-cute.webp"
         alt="Cubix"
         className={loaderStyles.logo}
         loading="eager"

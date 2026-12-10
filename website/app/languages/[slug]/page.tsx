@@ -1,10 +1,16 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { getLanguageMeta, getHandcraftedSystems } from '@/lib/mdx';
+import { getLanguageMeta, getHandcraftedSystems, getAllLanguageSlugs } from '@/lib/mdx';
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getAllLanguageSlugs().map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

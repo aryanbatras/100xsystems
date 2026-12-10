@@ -7,6 +7,12 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getKnowledgeItems('technologies').map((item) => ({ slug: item.slug }));
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const item = getKnowledgeItem('technologies', slug);

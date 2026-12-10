@@ -113,7 +113,7 @@ export default function RootLayout({
           logo={
             <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
               <img
-                src="/assets/cubix/base/cubix-brand-logo.png"
+                src="/assets/cubix/base/cubix-brand-logo.webp"
                 alt="Cubix"
                 className="h-10 w-auto lg:h-12"
               />

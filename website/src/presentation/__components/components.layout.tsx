@@ -540,7 +540,7 @@ export function Footer({ className }: FooterProps) {
         <div className="max-w-[1000px] mx-auto text-center">
           <div className="flex flex-col items-center gap-4 lg:gap-6">
             <img
-              src="/assets/cubix/images/many-cubix-on-a-holy-tree.png"
+              src="/assets/cubix/images/many-cubix-on-a-holy-tree.webp"
               alt="Cubix community"
               className="w-full max-w-[400px] lg:max-w-[500px] h-auto object-contain"
             />

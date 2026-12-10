@@ -411,7 +411,7 @@ function KnowledgeReadingContent({ item, domain, sidebarItems }: KnowledgeItemDe
               <div className="flex items-center justify-between mb-8">
                 <a href="/" className="inline-flex items-center gap-3 hover:opacity-80 transition-opacity">
                   <img
-                    src="/assets/cubix/base/cubix-brand-logo.png"
+                    src="/assets/cubix/base/cubix-brand-logo.webp"
                     alt="Cubix"
                     className="h-8 w-auto lg:h-10"
                   />

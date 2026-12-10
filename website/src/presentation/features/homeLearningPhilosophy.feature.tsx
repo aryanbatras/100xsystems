@@ -6,12 +6,12 @@ const principles = [
   {
     label: 'Depth',
     text: 'Over speed. Understanding one system deeply beats skimming ten.',
-    image: '/assets/cubix/images/cubix-sitting-and-reading-book.png',
+    image: '/assets/cubix/images/cubix-sitting-and-reading-book.webp',
   },
   {
     label: 'Build',
     text: 'First. Read source code. Break things. Rebuild.',
-    image: '/assets/cubix/images/cubix-deploy-btn.png',
+    image: '/assets/cubix/images/cubix-deploy-btn.webp',
   },
   {
     label: 'Curiosity',
@@ -21,7 +21,7 @@ const principles = [
   {
     label: 'Understanding',
     text: 'Over memorization. Why it works beats how it works.',
-    image: '/assets/cubix/images/two-cubes-laptop.png',
+    image: '/assets/cubix/images/two-cubes-laptop.webp',
   },
 ];
 

@@ -39,7 +39,7 @@ export function HomeBuildSystems() {
             transition={{ duration: 0.5 }}
           >
             <img
-              src="/assets/cubix/images/cubix-putting-yellow-box-in-almirah.png"
+              src="/assets/cubix/images/cubix-putting-yellow-box-in-almirah.webp"
               alt="Building piece by piece"
               className="w-full max-w-[300px] h-auto object-contain"
             />
@@ -59,7 +59,7 @@ export function HomeBuildSystems() {
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <img
-              src="/assets/cubix/images/cubix-deploy-btn.png"
+              src="/assets/cubix/images/cubix-deploy-btn.webp"
               alt="Deploy with confidence"
               className="w-full max-w-[300px] h-auto object-contain"
             />
@@ -81,7 +81,7 @@ export function HomeBuildSystems() {
           transition={{ duration: 0.5, delay: 0.2 }}
         >
           <img
-            src="/assets/cubix/images/cubix-journey-landscape-transparent-bg.png"
+            src="/assets/cubix/images/cubix-journey-landscape-transparent-bg.webp"
             alt="The engineering journey"
             className="w-full h-auto object-cover"
           />

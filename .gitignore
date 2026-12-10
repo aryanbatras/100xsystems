@@ -24,3 +24,5 @@ website/supabase/
 .mimocode/**
 
 _test-smoke/
+.vercel
+.env*

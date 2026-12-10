@@ -1,10 +1,18 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getSystemMeta, getSystemFileAtPath, getAllSystemFiles } from '@/lib/mdx';
+import { getSystemMeta, getSystemFileAtPath, getAllSystemFiles, getAllSystemSlugs } from '@/lib/mdx';
 import { SystemFileReadingClient } from './SystemFileReadingClient';
 
 interface Props {
   params: Promise<{ slug: string; path: string[] }>;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getAllSystemSlugs().flatMap((slug) =>
+    getAllSystemFiles(slug).map((file) => ({ slug, path: file.pathSegments }))
+  );
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

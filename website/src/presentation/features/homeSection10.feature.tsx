@@ -15,7 +15,7 @@ export function HomeSection10() {
           transition={{ duration: 0.7 }}
         >
           <img
-            src="/assets/cubix/images/many-cubix-on-a-holy-tree.png"
+            src="/assets/cubix/images/many-cubix-on-a-holy-tree.webp"
             alt="Cubix community"
             className="w-full max-w-[500px] h-auto object-contain"
           />

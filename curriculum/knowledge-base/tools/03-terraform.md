@@ -3,7 +3,7 @@ title: "Terraform"
 order: 3
 difficulty: "Intermediate"
 tags: ["infrastructure", "iac", "devops", "cloud"]
-```
+---
 
 Infrastructure-as-code tool by HashiCorp for building and versioning infrastructure.
 

@@ -3,10 +3,10 @@
 import { motion } from 'motion/react';
 
 const cubixImages = [
-  { src: '/assets/cubix/images/cubix-close-up-cute.png', alt: 'Cubix close up' },
-  { src: '/assets/cubix/images/cubix-sitting-and-reading-book.png', alt: 'Cubix reading' },
+  { src: '/assets/cubix/images/cubix-close-up-cute.webp', alt: 'Cubix close up' },
+  { src: '/assets/cubix/images/cubix-sitting-and-reading-book.webp', alt: 'Cubix reading' },
   { src: '/assets/cubix/images/cubix-pieces-rubik-cube-in-air.png', alt: 'Cubix with puzzle pieces' },
-  { src: '/assets/cubix/images/two-cubes-laptop.png', alt: 'Cubix at laptop' },
+  { src: '/assets/cubix/images/two-cubes-laptop.webp', alt: 'Cubix at laptop' },
 ];
 
 export function HomeCubixShowcase() {

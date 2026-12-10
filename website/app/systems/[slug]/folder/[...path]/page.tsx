@@ -1,10 +1,18 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getSystemMeta, getSystemDirectoryContents, systemHasDirectory } from '@/lib/mdx';
+import { getSystemMeta, getSystemDirectoryContents, systemHasDirectory, getAllSystemSlugs, getSystemTagPaths } from '@/lib/mdx';
 import { FolderBrowserClient } from './FolderBrowserClient';
 
 interface Props {
   params: Promise<{ slug: string; path: string[] }>;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getAllSystemSlugs().flatMap((slug) =>
+    getSystemTagPaths(slug).map((path) => ({ slug, path }))
+  );
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

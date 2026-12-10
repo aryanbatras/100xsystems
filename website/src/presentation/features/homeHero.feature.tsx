@@ -52,7 +52,7 @@ export function HomeHero() {
             className="inline-flex items-center gap-4 px-14 py-6 text-fg-secondary text-lg font-bold uppercase tracking-wider transition-all duration-200 hover:text-fg relative after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-full after:bg-accent-yellow after:origin-left after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300"
           >
             <img
-              src="/assets/cubix/images/cubix-close-up-cute.png"
+              src="/assets/cubix/images/cubix-close-up-cute.webp"
               alt=""
               className="h-12 w-12 object-contain"
               aria-hidden="true"

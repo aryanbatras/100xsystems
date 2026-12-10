@@ -1,10 +1,16 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { Heading, Text, Badge, Breadcrumbs, Icon, Button, Divider } from '@/presentation/__components';
-import { getSystemMeta } from '@/lib/mdx';
+import { getSystemMeta, getAllSystemSlugs } from '@/lib/mdx';
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return getAllSystemSlugs().map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

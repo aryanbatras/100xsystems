@@ -11,7 +11,7 @@ const products = [
     description:
       'Not a course. Not a tutorial. A platform for engineers who want to build real systems. The first of many 100XSystems products.',
     url: 'https://startx.100xsystems.dev',
-    screenshot: '/websites/startx.100xsystems.dev.png',
+    screenshot: '/websites/startx.100xsystems.dev.webp',
     flagship: true
   },
   {
@@ -20,7 +20,7 @@ const products = [
     description:
       'Peer-to-peer learning environment. Connect with engineers, share knowledge, and collaborate on projects that matter.',
     url: 'https://peerly.100xsystems.dev',
-    screenshot: '/websites/peerly.100xsystems.dev.png',
+    screenshot: '/websites/peerly.100xsystems.dev.webp',
   },
   {
     name: '100X Tools',
@@ -28,7 +28,7 @@ const products = [
     description:
       'Merge PDFs, resize images, remove backgrounds. Everything runs in your browser. No uploads. No signups. Your files never leave your machine.',
     url: 'https://tools.100xsystems.dev',
-    screenshot: '/websites/tools.100xsystems.dev.png',
+    screenshot: '/websites/tools.100xsystems.dev.webp',
   },
   {
     name: 'Engineering Blog',
@@ -36,7 +36,7 @@ const products = [
     description:
       'Articles on system architecture, clean code, distributed systems, and engineering practices that actually scale.',
     url: 'https://blog.100xsystems.dev',
-    screenshot: '/websites/blog.100xsystems.dev.png',
+    screenshot: '/websites/blog.100xsystems.dev.webp',
   },
 ];
 

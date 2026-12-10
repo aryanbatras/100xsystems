@@ -22,7 +22,7 @@ export function HomeVideoParallax() {
         <motion.div style={{ y: imageY }} className="relative flex">
           <div className="relative w-full flex items-center justify-center">
             <img
-              src="/assets/cubix/images/many-cubix-roadmaps-no-bg.png"
+              src="/assets/cubix/images/many-cubix-roadmaps-no-bg.webp"
               alt="Cubix roadmaps — floating islands of learning"
               className="w-full max-w-[500px] h-auto object-contain"
             />

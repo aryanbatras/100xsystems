@@ -35,7 +35,7 @@ export function HomeSection3() {
         >
           <div className="relative w-full max-w-[400px] aspect-square">
             <img
-              src="/assets/cubix/images/cubix-with-half-joined-rubik-cube-white-purple-cubes.png"
+              src="/assets/cubix/images/cubix-with-half-joined-rubik-cube-white-purple-cubes.webp"
               alt="Cubix character with rubik cube"
               className="w-full h-full object-contain"
             />
